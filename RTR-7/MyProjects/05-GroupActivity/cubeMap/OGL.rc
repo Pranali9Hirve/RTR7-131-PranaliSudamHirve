@@ -1,0 +1,16 @@
+// locally created and used hence in double quotes
+#include "OGL.h"
+
+MYICON ICON PshIcon.ico
+
+IDBITMAP_NX BITMAP nx.bmp
+
+IDBITMAP_NY BITMAP ny.bmp
+
+IDBITMAP_NZ BITMAP nz.bmp
+
+IDBITMAP_PX BITMAP px.bmp
+
+IDBITMAP_PY BITMAP py.bmp
+
+IDBITMAP_PZ BITMAP pz.bmp
